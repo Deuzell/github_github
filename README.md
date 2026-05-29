@@ -604,3 +604,5 @@ You have completed the minicourse when you can confidently explain and perform t
 > issue → branch → change → commit → push → pull request → review → merge → pull latest main
 
 That loop is the heart of everyday GitHub collaboration.
+
+kikou lol
